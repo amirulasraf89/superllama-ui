@@ -1,0 +1,6 @@
+{
+  "name": "SuperLlama UI",
+  "description": "A modern, responsive chat interface for the SuperLlama AI agent, featuring Markdown support and KaTeX math rendering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

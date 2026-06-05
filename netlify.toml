@@ -1,0 +1,19 @@
+[build]
+  publish = "dist"
+  command = "npm run build"
+
+# JANGAN proxy /api/* lagi — kita guna URL terus untuk chat (SSE)
+# Tapi kalau anda nak proxy endpoint NON-streaming (health, history, models),
+# anda boleh kekalkan ini:
+
+# [[redirects]]
+#   from = "/api/health"
+#   to = "https://api-superllama.merakistore.app/api/health"
+#   status = 200
+#   force = true
+
+# Fallback SPA
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
